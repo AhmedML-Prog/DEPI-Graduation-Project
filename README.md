@@ -42,7 +42,7 @@ Both models share **identical** data splits, train-only vocabulary, embedding si
 | Weighted-F1 | 0.6282 | **0.6355** | +0.0073 |
 | Recurrent parameters | **8,320** | 33,280 | 4.0× |
 | Total parameters | **650,499** | 675,459 | — |
-| Training time (RTX 3060 Laptop) | 37.2 s | **25.4 s** | −11.8 s |
+| Training time | 37.2 s | **25.4 s** | −11.8 s |
 | Inference (ms / 1,000 tweets) | 43.5 | **20.7** | −22.8 |
 
 **Takeaways**
