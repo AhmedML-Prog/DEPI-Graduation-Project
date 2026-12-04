@@ -1,0 +1,23 @@
+# Virtual environments
+.venv*/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary validation-candidate checkpoints and legacy Keras models
+# (the final selected models are models/rnn_model.pt and models/lstm_model.pt)
+models/_cand_*
+models/*.keras
+
+# Streamlit / OS / editor files
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

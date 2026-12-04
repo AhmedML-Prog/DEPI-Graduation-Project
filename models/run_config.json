@@ -1,0 +1,27 @@
+{
+  "framework": "PyTorch",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "cuda_version": "12.6",
+  "pytorch_version": "2.14.1+cu126",
+  "seed": 42,
+  "split_strategy": "pooled_global_dedup_stratified_70_15_15",
+  "vocab_size": 10000,
+  "max_len": 48,
+  "embed_dim": 64,
+  "rnn_units": 64,
+  "dense_units": 32,
+  "dropout": 0.4,
+  "batch_size": 128,
+  "epochs": 15,
+  "learning_rate": 0.001,
+  "grad_clipnorm": 1.0,
+  "patience": 3,
+  "use_class_weight": false,
+  "selected_candidate": "u64_unweighted",
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ]
+}

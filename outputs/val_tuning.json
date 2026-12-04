@@ -1,0 +1,57 @@
+{
+  "selection_criterion": "mean_val_f1_macro_across_rnn_and_lstm",
+  "selected_candidate": "u64_unweighted",
+  "candidates": [
+    {
+      "name": "u64_unweighted",
+      "rnn_units": 64,
+      "dropout": 0.4,
+      "learning_rate": 0.001,
+      "use_class_weight": false,
+      "rnn_best_val_loss": 0.8142,
+      "rnn_best_val_acc": 0.629,
+      "rnn_best_val_f1": 0.6147,
+      "rnn_epochs": 11,
+      "lstm_best_val_loss": 0.7875,
+      "lstm_best_val_acc": 0.6467,
+      "lstm_best_val_f1": 0.6116,
+      "lstm_epochs": 8,
+      "mean_val_f1_macro": 0.6131,
+      "mean_val_accuracy": 0.6379
+    },
+    {
+      "name": "u64_balanced",
+      "rnn_units": 64,
+      "dropout": 0.4,
+      "learning_rate": 0.001,
+      "use_class_weight": true,
+      "rnn_best_val_loss": 0.8414,
+      "rnn_best_val_acc": 0.5857,
+      "rnn_best_val_f1": 0.5851,
+      "rnn_epochs": 10,
+      "lstm_best_val_loss": 0.813,
+      "lstm_best_val_acc": 0.6157,
+      "lstm_best_val_f1": 0.6106,
+      "lstm_epochs": 8,
+      "mean_val_f1_macro": 0.5979,
+      "mean_val_accuracy": 0.6007
+    },
+    {
+      "name": "u128_balanced",
+      "rnn_units": 128,
+      "dropout": 0.4,
+      "learning_rate": 0.001,
+      "use_class_weight": true,
+      "rnn_best_val_loss": 0.8613,
+      "rnn_best_val_acc": 0.5831,
+      "rnn_best_val_f1": 0.5815,
+      "rnn_epochs": 10,
+      "lstm_best_val_loss": 0.7979,
+      "lstm_best_val_acc": 0.6251,
+      "lstm_best_val_f1": 0.6183,
+      "lstm_epochs": 8,
+      "mean_val_f1_macro": 0.5999,
+      "mean_val_accuracy": 0.6041
+    }
+  ]
+}
